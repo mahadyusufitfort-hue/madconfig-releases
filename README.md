@@ -43,6 +43,10 @@ Scans, sites and saved passwords stay on your PC. Madconfig only goes online for
 
 - [How to find all devices on your network in Windows](https://getmadtools.com/guides/find-all-devices-on-network/?s=github)
 - [How to find every IP camera and NVR on your network](https://getmadtools.com/guides/find-ip-cameras-on-network/?s=github)
+- [How to find an IP address from a MAC address (and MAC from IP)](https://getmadtools.com/guides/find-ip-from-mac-address/)
+- [How to find the IP address of a device on your network](https://getmadtools.com/guides/find-device-ip-address/)
+- [How to find your router's IP address on Windows](https://getmadtools.com/guides/find-router-ip-address/)
+- [What is ONVIF, and how to find ONVIF cameras](https://getmadtools.com/guides/onvif-camera-discovery/)
 - [Advanced IP Scanner alternative for Windows](https://getmadtools.com/madconfig/advanced-ip-scanner-alternative/?s=github)
 - [Angry IP Scanner alternative for Windows](https://getmadtools.com/madconfig/angry-ip-scanner-alternative/?s=github)
 
